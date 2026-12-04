@@ -12,6 +12,9 @@ course:
   RNCPBloc: ## brique transversale sécurité — adossée à BC03 (compétence C25)
     - RNCP40573BC03
   timing: 2 ## durée prévue en jours
+  location: "mixte" ## facultatif : "présentiel", "distanciel" ou "mixte" (défaut : "mixte")
+  supervision: "formateur" ## facultatif : "formateur" (avec formateur ou formatrice), "autonomie",
+                           ## ou "autoformation" (auto-formation connexe à un cours) ; défaut : "formateur"
 
 credits:
   authors: ## signataires du cours, dans l'ordre où ils doivent apparaître
